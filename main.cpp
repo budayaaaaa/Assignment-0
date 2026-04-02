@@ -3,9 +3,9 @@
 using namespace std;
 
 int main(){
-    string user;
-    cin >> user;
-    cout << "hello ," << user;
+    string name;
+    cin >> nama;
+    cout << "hello ," << nama;
     return 0;
 }
 

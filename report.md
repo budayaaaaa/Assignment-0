@@ -1,0 +1,1 @@
+Ini tugas Assignment-0 Pak Fuad sekalian mencoba github.
